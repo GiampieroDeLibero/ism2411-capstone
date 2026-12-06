@@ -7,10 +7,9 @@
 ## How to run
 
 1. Install packages: `pip install pandas matplotlib`
-2. Go to the project folder: `cd capstone`
-3. Run: `python capstone_giampiero.py`
-4. Charts are saved to `charts/` and the cleaned data to `data/clean_data.csv`.
+2. Run from the repo folder: `python capstone/capstone_giampiero.py`
+3. Reads `capstone/data/capstone_finance.csv`; saves charts to `capstone/charts/` and the cleaned data to `capstone/data/clean_data.csv`.
 
 ## AI disclosure
 
-_(List any AI tools used and what for.)_ Example: Claude (Anthropic) was used to download the dataset, set up this repository and folder structure, and look up pandas/matplotlib syntax. All business questions, analysis, interpretations, and report writing are my own.
+I used Claude (Anthropic) to set up this repository and folder structure, and to write the Python code (data cleaning, derived columns, summary tables, and charts) for business questions I chose myself. The business questions, the interpretation of results, the written report, and the video are my own work.
