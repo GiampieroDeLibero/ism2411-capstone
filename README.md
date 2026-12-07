@@ -2,7 +2,7 @@
 
 **Name:** Giampiero De Libero
 
-**Video:** _(YouTube link goes here)_
+**Video:** [_(YouTube link goes here)_](https://www.youtube.com/watch?v=c7SmLsUgSes)
 
 ## How to run
 
